@@ -7,7 +7,7 @@ class PortafolioWeb(ft.Container):
         self._page = page
         self._page.padding = 0
         self._page.fonts = {"Starjhol": "Starjhol.ttf"}
-        self._page.title = "Mi Portafolio"
+        self._page.title = "JayC24K"
         
         # Iniciar con tema claro
         self._page.theme_mode = ft.ThemeMode.LIGHT
